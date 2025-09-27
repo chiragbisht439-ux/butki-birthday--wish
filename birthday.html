@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAPPY BIRTHDAY TO YOU!</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f7f7f7;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            color: white;
+            transform: scale(0.9);
+            animation: bounceIn 1.5s ease-out forwards;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: textGlow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ff6f61;
+            margin-bottom: 15px;
+            animation: rotateIn 1.5s ease-out;
+        }
+
+        @keyframes rotateIn {
+            0% {
+                transform: rotate(-360deg) scale(0);
+                opacity: 0;
+            }
+            100% {
+                transform: rotate(0deg) scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes bounceIn {
+            0% { opacity: 0; transform: scale(0.5); }
+            70% { opacity: 1; transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes textGlow {
+            0% { text-shadow: 0 0 5px rgba(255, 255, 255, 0.7), 0 0 10px #ff6f61; }
+            100% { text-shadow: 0 0 15px rgba(255, 255, 255, 1), 0 0 20px #ff9a9e; }
+        }
+    </style>
+</head>
+<body>
+
+    <audio controls autoplay loop style="margin-bottom: 20px;">
+        <source src="birthday_song.mp3" type="audio/mp3">
+        Aapka browser gaana support nahi karta.
+    </audio>
+
+    <div class="card">
+        <img src="birthday_pic.jpg" alt="Birthday Person Photo" class="profile-pic">
+
+        <h1>HAPPY BIRTHDAY TO YOU, [BUTKI, CHOTU, YASEEN]! 🎉</h1>
+        
+        <p>MUJHEY NI PATA BEST WISH KAISE KRTE H KISI KO KIA BHI NI SOCHA KUCH NEW TRY KRU TO BANA DIA TUMHARE LIYE. </p>
+        <p>happppyy birthday to you agaiinnn botuu or butki ho tum meri!</p>
+        <p style="margin-top: 20px; font-size: 1.5em;">🎂 Best Wishes! 🥳</p>
+    </div>
+
+</body>
+</html>
